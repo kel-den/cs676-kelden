@@ -1,0 +1,150 @@
+{
+    "dataset_overview": {
+        "rows": 20640,
+        "columns": 9,
+        "column_names": [
+            "MedInc",
+            "HouseAge",
+            "AveRooms",
+            "AveBedrms",
+            "Population",
+            "AveOccup",
+            "Latitude",
+            "Longitude",
+            "MedHouseVal"
+        ],
+        "memory_usage_mb": 1.4174
+    },
+    "feature_types": {
+        "numerical": [
+            "MedInc",
+            "HouseAge",
+            "AveRooms",
+            "AveBedrms",
+            "Population",
+            "AveOccup",
+            "Latitude",
+            "Longitude",
+            "MedHouseVal"
+        ],
+        "categorical": [],
+        "data_types": {
+            "MedInc": "float64",
+            "HouseAge": "float64",
+            "AveRooms": "float64",
+            "AveBedrms": "float64",
+            "Population": "float64",
+            "AveOccup": "float64",
+            "Latitude": "float64",
+            "Longitude": "float64",
+            "MedHouseVal": "float64"
+        }
+    },
+    "data_quality": {
+        "total_missing_values": 0,
+        "missing_values_per_column": {
+            "MedInc": 0,
+            "HouseAge": 0,
+            "AveRooms": 0,
+            "AveBedrms": 0,
+            "Population": 0,
+            "AveOccup": 0,
+            "Latitude": 0,
+            "Longitude": 0,
+            "MedHouseVal": 0
+        },
+        "duplicate_rows": 0
+    },
+    "descriptive_statistics": {
+        "MedInc": {
+            "count": 20640.0,
+            "mean": 3.8707,
+            "std": 1.8998,
+            "min": 0.4999,
+            "25%": 2.5634,
+            "50%": 3.5348,
+            "75%": 4.7432,
+            "max": 15.0001
+        },
+        "HouseAge": {
+            "count": 20640.0,
+            "mean": 28.6395,
+            "std": 12.5856,
+            "min": 1.0,
+            "25%": 18.0,
+            "50%": 29.0,
+            "75%": 37.0,
+            "max": 52.0
+        },
+        "AveRooms": {
+            "count": 20640.0,
+            "mean": 5.429,
+            "std": 2.4742,
+            "min": 0.8462,
+            "25%": 4.4407,
+            "50%": 5.2291,
+            "75%": 6.0524,
+            "max": 141.9091
+        },
+        "AveBedrms": {
+            "count": 20640.0,
+            "mean": 1.0967,
+            "std": 0.4739,
+            "min": 0.3333,
+            "25%": 1.0061,
+            "50%": 1.0488,
+            "75%": 1.0995,
+            "max": 34.0667
+        },
+        "Population": {
+            "count": 20640.0,
+            "mean": 1425.4767,
+            "std": 1132.4621,
+            "min": 3.0,
+            "25%": 787.0,
+            "50%": 1166.0,
+            "75%": 1725.0,
+            "max": 35682.0
+        },
+        "AveOccup": {
+            "count": 20640.0,
+            "mean": 3.0707,
+            "std": 10.386,
+            "min": 0.6923,
+            "25%": 2.4297,
+            "50%": 2.8181,
+            "75%": 3.2823,
+            "max": 1243.3333
+        },
+        "Latitude": {
+            "count": 20640.0,
+            "mean": 35.6319,
+            "std": 2.136,
+            "min": 32.54,
+            "25%": 33.93,
+            "50%": 34.26,
+            "75%": 37.71,
+            "max": 41.95
+        },
+        "Longitude": {
+            "count": 20640.0,
+            "mean": -119.5697,
+            "std": 2.0035,
+            "min": -124.35,
+            "25%": -121.8,
+            "50%": -118.49,
+            "75%": -118.01,
+            "max": -114.31
+        },
+        "MedHouseVal": {
+            "count": 20640.0,
+            "mean": 2.0686,
+            "std": 1.154,
+            "min": 0.15,
+            "25%": 1.196,
+            "50%": 1.797,
+            "75%": 2.6472,
+            "max": 5.0
+        }
+    }
+}
