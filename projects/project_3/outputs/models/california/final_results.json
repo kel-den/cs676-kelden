@@ -1,0 +1,133 @@
+{
+    "dataset": "california",
+    "task_type": "regression",
+    "target_column": "MedHouseVal",
+    "experiment_type": "final_model_evaluation",
+    "random_state": 42,
+    "cv_folds": 5,
+    "training_observations": 16512,
+    "testing_observations": 4128,
+    "primary_metric": "rmse",
+    "selected_model": "random_forest_regressor",
+    "selected_configuration": "optimized",
+    "selected_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": 25,
+        "max_features": 0.5,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "selected_threshold": null,
+    "test_set_evaluated": true,
+    "cross_validation_metrics": {
+        "rmse": {
+            "mean": 0.49822812292457447,
+            "std": 0.011677371097292525,
+            "fold_scores": [
+                0.5095254529277113,
+                0.4928121999974532,
+                0.48655774932026286,
+                0.5147587604407475,
+                0.4874864519366975
+            ]
+        },
+        "mae": {
+            "mean": 0.32830421667345344,
+            "std": 0.005381493046265629,
+            "fold_scores": [
+                0.33775122107392497,
+                0.3266494262719217,
+                0.3220887871073784,
+                0.3300597804663494,
+                0.3249718684476928
+            ]
+        },
+        "r2": {
+            "mean": 0.8142313856227638,
+            "std": 0.006418956323110944,
+            "fold_scores": [
+                0.8118706746705753,
+                0.8171657374387588,
+                0.8224800562140566,
+                0.8033058431865068,
+                0.8163346166039216
+            ]
+        }
+    },
+    "threshold_optimization": [],
+    "test_metrics": {
+        "rmse": 0.49205976005898716,
+        "mae": 0.3196383473370328,
+        "r2": 0.8152311137288337
+    },
+    "baseline_model": "dummy_regressor",
+    "baseline_test_metrics": {
+        "rmse": 1.1448563543099792,
+        "mae": 0.9060685490007149,
+        "r2": -0.00021908714592466794
+    },
+    "absolute_primary_metric_improvement": 0.6527965942509921,
+    "residual_analysis": {
+        "mean": -0.009185191224600079,
+        "median": -0.05294788942446382,
+        "std": 0.4919740234315991,
+        "minimum": -2.8376265000000003,
+        "maximum": 3.149276333333333,
+        "q25": -0.23378653711819616,
+        "q75": 0.14446531430009335,
+        "positive_residuals": 1714,
+        "negative_residuals": 2414
+    },
+    "model_interpretation": {
+        "method": "impurity_based_feature_importance",
+        "features": [
+            {
+                "feature": "numerical__MedInc",
+                "importance": 0.4333430163900727
+            },
+            {
+                "feature": "numerical__AveOccup",
+                "importance": 0.12968104699102642
+            },
+            {
+                "feature": "numerical__Latitude",
+                "importance": 0.11383501542489492
+            },
+            {
+                "feature": "numerical__Longitude",
+                "importance": 0.10948238709572979
+            },
+            {
+                "feature": "numerical__AveRooms",
+                "importance": 0.0935688168553562
+            },
+            {
+                "feature": "numerical__HouseAge",
+                "importance": 0.0543560011504648
+            },
+            {
+                "feature": "numerical__AveBedrms",
+                "importance": 0.036395791174235664
+            },
+            {
+                "feature": "numerical__Population",
+                "importance": 0.029337924918219536
+            }
+        ]
+    },
+    "final_fit_time_seconds": 16.2003,
+    "total_evaluation_time_seconds": 17.004
+}

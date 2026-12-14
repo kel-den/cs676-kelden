@@ -1,0 +1,673 @@
+{
+    "dataset": "california",
+    "task_type": "regression",
+    "target_column": "MedHouseVal",
+    "experiment_type": "hyperparameter_optimization",
+    "random_state": 42,
+    "cv_folds": 5,
+    "training_observations": 16512,
+    "testing_observations": 4128,
+    "primary_metric": "rmse",
+    "test_set_evaluated": false,
+    "best_initial_model": "random_forest_regressor",
+    "best_initial_cv_score": 0.5110092121372198,
+    "best_model": "random_forest_regressor",
+    "best_configuration": "optimized",
+    "best_cv_score": 0.49822812292457447,
+    "total_configurations_evaluated": 20,
+    "optimization_results": [
+        {
+            "model_name": "ridge_regression",
+            "search_method": "grid",
+            "search_space": {
+                "model__alpha": [
+                    0.01,
+                    0.1,
+                    1,
+                    10,
+                    100
+                ]
+            },
+            "configurations_evaluated": 5,
+            "best_parameters": {
+                "model__alpha": 1
+            },
+            "parameters": {
+                "alpha": 1,
+                "copy_X": true,
+                "fit_intercept": true,
+                "max_iter": null,
+                "positive": false,
+                "random_state": null,
+                "solver": "auto",
+                "tol": 0.0001
+            },
+            "scale_numeric": true,
+            "cv_folds": 5,
+            "validation_metrics": {
+                "rmse": {
+                    "mean": 0.7205090731464322,
+                    "std": 0.013894835993911985,
+                    "fold_scores": [
+                        0.7339025156537037,
+                        0.725157010425136,
+                        0.6972707266110908,
+                        0.733374487220029,
+                        0.712840625822202
+                    ]
+                },
+                "mae": {
+                    "mean": 0.5290560309795568,
+                    "std": 0.00938078259717526,
+                    "fold_scores": [
+                        0.5407127184263564,
+                        0.5287811167947963,
+                        0.5127455725959623,
+                        0.5351165137933895,
+                        0.5279242332872794
+                    ]
+                },
+                "r2": {
+                    "mean": 0.6114572782460861,
+                    "std": 0.012357105731872771,
+                    "fold_scores": [
+                        0.6096973649524393,
+                        0.6041243560009377,
+                        0.6354297472807025,
+                        0.6007586082651928,
+                        0.607276314731158
+                    ]
+                }
+            },
+            "training_metrics": {
+                "rmse": {
+                    "mean": 0.7195616334464696,
+                    "std": 0.003453069051557803,
+                    "fold_scores": [
+                        0.7161741921770316,
+                        0.7186265718319548,
+                        0.7252637283019189,
+                        0.7162446899531716,
+                        0.7214989849682714
+                    ]
+                },
+                "mae": {
+                    "mean": 0.5285480755958079,
+                    "std": 0.0023089493066163953,
+                    "fold_scores": [
+                        0.5257426108664272,
+                        0.5276051170917978,
+                        0.5325294291088587,
+                        0.5274270888382255,
+                        0.5294361320737305
+                    ]
+                },
+                "r2": {
+                    "mean": 0.6126621667101079,
+                    "std": 0.0030560335236514574,
+                    "fold_scores": [
+                        0.6131487867162083,
+                        0.614284811189744,
+                        0.6067455991020285,
+                        0.6154527736131941,
+                        0.6136788629293646
+                    ]
+                }
+            },
+            "mean_fit_time_seconds": 0.02102174758911133,
+            "total_time_seconds": 3.5545,
+            "baseline_comparison": {
+                "metric": "rmse",
+                "baseline_score": 0.7205090731464322,
+                "optimized_score": 0.7205090731464322,
+                "absolute_improvement": 0.0,
+                "relative_improvement_percent": 0.0,
+                "improved": false
+            }
+        },
+        {
+            "model_name": "random_forest_regressor",
+            "search_method": "randomized",
+            "search_space": {
+                "model__n_estimators": [
+                    100,
+                    200,
+                    300
+                ],
+                "model__max_depth": [
+                    null,
+                    15,
+                    25,
+                    35
+                ],
+                "model__min_samples_split": [
+                    2,
+                    5,
+                    10
+                ],
+                "model__min_samples_leaf": [
+                    1,
+                    2,
+                    4
+                ],
+                "model__max_features": [
+                    0.5,
+                    0.75,
+                    1.0
+                ]
+            },
+            "configurations_evaluated": 15,
+            "best_parameters": {
+                "model__n_estimators": 300,
+                "model__min_samples_split": 2,
+                "model__min_samples_leaf": 1,
+                "model__max_features": 0.5,
+                "model__max_depth": 25
+            },
+            "parameters": {
+                "bootstrap": true,
+                "ccp_alpha": 0.0,
+                "criterion": "squared_error",
+                "max_depth": 25,
+                "max_features": 0.5,
+                "max_leaf_nodes": null,
+                "max_samples": null,
+                "min_impurity_decrease": 0.0,
+                "min_samples_leaf": 1,
+                "min_samples_split": 2,
+                "min_weight_fraction_leaf": 0.0,
+                "monotonic_cst": null,
+                "n_estimators": 300,
+                "n_jobs": 1,
+                "oob_score": false,
+                "random_state": 42,
+                "verbose": 0,
+                "warm_start": false
+            },
+            "scale_numeric": false,
+            "cv_folds": 5,
+            "validation_metrics": {
+                "rmse": {
+                    "mean": 0.49822812292457447,
+                    "std": 0.011677371097292525,
+                    "fold_scores": [
+                        0.5095254529277113,
+                        0.4928121999974532,
+                        0.48655774932026286,
+                        0.5147587604407475,
+                        0.4874864519366975
+                    ]
+                },
+                "mae": {
+                    "mean": 0.32830421667345344,
+                    "std": 0.005381493046265629,
+                    "fold_scores": [
+                        0.33775122107392497,
+                        0.3266494262719217,
+                        0.3220887871073784,
+                        0.3300597804663494,
+                        0.3249718684476928
+                    ]
+                },
+                "r2": {
+                    "mean": 0.8142313856227638,
+                    "std": 0.006418956323110944,
+                    "fold_scores": [
+                        0.8118706746705753,
+                        0.8171657374387588,
+                        0.8224800562140566,
+                        0.8033058431865068,
+                        0.8163346166039216
+                    ]
+                }
+            },
+            "training_metrics": {
+                "rmse": {
+                    "mean": 0.1843940382777966,
+                    "std": 0.0008972159202510307,
+                    "fold_scores": [
+                        0.18309266124035184,
+                        0.18487772932707386,
+                        0.18550563321473099,
+                        0.1836073149880903,
+                        0.18488685261873608
+                    ]
+                },
+                "mae": {
+                    "mean": 0.12141000529052848,
+                    "std": 0.0005181150036512469,
+                    "fold_scores": [
+                        0.12051022740832537,
+                        0.1217626930848957,
+                        0.12203522252454582,
+                        0.12145543536290178,
+                        0.12128644807197372
+                    ]
+                },
+                "r2": {
+                    "mean": 0.9745642887720332,
+                    "std": 0.00017245094711040322,
+                    "fold_scores": [
+                        0.9747158415153172,
+                        0.9744712591433341,
+                        0.9742726011316193,
+                        0.974729908634608,
+                        0.9746318334352869
+                    ]
+                }
+            },
+            "mean_fit_time_seconds": 12.786430263519287,
+            "total_time_seconds": 329.0853,
+            "baseline_comparison": {
+                "metric": "rmse",
+                "baseline_score": 0.5110092121372198,
+                "optimized_score": 0.49822812292457447,
+                "absolute_improvement": 0.012781089212645369,
+                "relative_improvement_percent": 2.501146536906912,
+                "improved": true
+            }
+        }
+    ],
+    "model_results": [
+        {
+            "model_name": "random_forest_regressor",
+            "search_method": "randomized",
+            "search_space": {
+                "model__n_estimators": [
+                    100,
+                    200,
+                    300
+                ],
+                "model__max_depth": [
+                    null,
+                    15,
+                    25,
+                    35
+                ],
+                "model__min_samples_split": [
+                    2,
+                    5,
+                    10
+                ],
+                "model__min_samples_leaf": [
+                    1,
+                    2,
+                    4
+                ],
+                "model__max_features": [
+                    0.5,
+                    0.75,
+                    1.0
+                ]
+            },
+            "configurations_evaluated": 15,
+            "best_parameters": {
+                "model__n_estimators": 300,
+                "model__min_samples_split": 2,
+                "model__min_samples_leaf": 1,
+                "model__max_features": 0.5,
+                "model__max_depth": 25
+            },
+            "parameters": {
+                "bootstrap": true,
+                "ccp_alpha": 0.0,
+                "criterion": "squared_error",
+                "max_depth": 25,
+                "max_features": 0.5,
+                "max_leaf_nodes": null,
+                "max_samples": null,
+                "min_impurity_decrease": 0.0,
+                "min_samples_leaf": 1,
+                "min_samples_split": 2,
+                "min_weight_fraction_leaf": 0.0,
+                "monotonic_cst": null,
+                "n_estimators": 300,
+                "n_jobs": 1,
+                "oob_score": false,
+                "random_state": 42,
+                "verbose": 0,
+                "warm_start": false
+            },
+            "scale_numeric": false,
+            "cv_folds": 5,
+            "validation_metrics": {
+                "rmse": {
+                    "mean": 0.49822812292457447,
+                    "std": 0.011677371097292525,
+                    "fold_scores": [
+                        0.5095254529277113,
+                        0.4928121999974532,
+                        0.48655774932026286,
+                        0.5147587604407475,
+                        0.4874864519366975
+                    ]
+                },
+                "mae": {
+                    "mean": 0.32830421667345344,
+                    "std": 0.005381493046265629,
+                    "fold_scores": [
+                        0.33775122107392497,
+                        0.3266494262719217,
+                        0.3220887871073784,
+                        0.3300597804663494,
+                        0.3249718684476928
+                    ]
+                },
+                "r2": {
+                    "mean": 0.8142313856227638,
+                    "std": 0.006418956323110944,
+                    "fold_scores": [
+                        0.8118706746705753,
+                        0.8171657374387588,
+                        0.8224800562140566,
+                        0.8033058431865068,
+                        0.8163346166039216
+                    ]
+                }
+            },
+            "training_metrics": {
+                "rmse": {
+                    "mean": 0.1843940382777966,
+                    "std": 0.0008972159202510307,
+                    "fold_scores": [
+                        0.18309266124035184,
+                        0.18487772932707386,
+                        0.18550563321473099,
+                        0.1836073149880903,
+                        0.18488685261873608
+                    ]
+                },
+                "mae": {
+                    "mean": 0.12141000529052848,
+                    "std": 0.0005181150036512469,
+                    "fold_scores": [
+                        0.12051022740832537,
+                        0.1217626930848957,
+                        0.12203522252454582,
+                        0.12145543536290178,
+                        0.12128644807197372
+                    ]
+                },
+                "r2": {
+                    "mean": 0.9745642887720332,
+                    "std": 0.00017245094711040322,
+                    "fold_scores": [
+                        0.9747158415153172,
+                        0.9744712591433341,
+                        0.9742726011316193,
+                        0.974729908634608,
+                        0.9746318334352869
+                    ]
+                }
+            },
+            "mean_fit_time_seconds": 12.786430263519287,
+            "total_time_seconds": 329.0853,
+            "baseline_comparison": {
+                "metric": "rmse",
+                "baseline_score": 0.5110092121372198,
+                "optimized_score": 0.49822812292457447,
+                "absolute_improvement": 0.012781089212645369,
+                "relative_improvement_percent": 2.501146536906912,
+                "improved": true
+            },
+            "selected_configuration": "optimized"
+        },
+        {
+            "model_name": "ridge_regression",
+            "parameters": {
+                "alpha": 1.0,
+                "copy_X": true,
+                "fit_intercept": true,
+                "max_iter": null,
+                "positive": false,
+                "random_state": null,
+                "solver": "auto",
+                "tol": 0.0001
+            },
+            "scale_numeric": true,
+            "cv_folds": 5,
+            "validation_metrics": {
+                "rmse": {
+                    "mean": 0.7205090731464322,
+                    "std": 0.013894835993911985,
+                    "fold_scores": [
+                        0.7339025156537037,
+                        0.725157010425136,
+                        0.6972707266110908,
+                        0.733374487220029,
+                        0.712840625822202
+                    ]
+                },
+                "mae": {
+                    "mean": 0.5290560309795568,
+                    "std": 0.00938078259717526,
+                    "fold_scores": [
+                        0.5407127184263564,
+                        0.5287811167947963,
+                        0.5127455725959623,
+                        0.5351165137933895,
+                        0.5279242332872794
+                    ]
+                },
+                "r2": {
+                    "mean": 0.6114572782460861,
+                    "std": 0.012357105731872771,
+                    "fold_scores": [
+                        0.6096973649524393,
+                        0.6041243560009377,
+                        0.6354297472807025,
+                        0.6007586082651928,
+                        0.607276314731158
+                    ]
+                }
+            },
+            "training_metrics": {
+                "rmse": {
+                    "mean": 0.7195616334464696,
+                    "std": 0.003453069051557803,
+                    "fold_scores": [
+                        0.7161741921770316,
+                        0.7186265718319548,
+                        0.7252637283019189,
+                        0.7162446899531716,
+                        0.7214989849682714
+                    ]
+                },
+                "mae": {
+                    "mean": 0.5285480755958079,
+                    "std": 0.0023089493066163953,
+                    "fold_scores": [
+                        0.5257426108664272,
+                        0.5276051170917978,
+                        0.5325294291088587,
+                        0.5274270888382255,
+                        0.5294361320737305
+                    ]
+                },
+                "r2": {
+                    "mean": 0.6126621667101079,
+                    "std": 0.0030560335236514574,
+                    "fold_scores": [
+                        0.6131487867162083,
+                        0.614284811189744,
+                        0.6067455991020285,
+                        0.6154527736131941,
+                        0.6136788629293646
+                    ]
+                }
+            },
+            "mean_fit_time_seconds": 0.021894168853759766,
+            "total_time_seconds": 0.1684,
+            "selected_configuration": "initial"
+        },
+        {
+            "model_name": "linear_regression",
+            "parameters": {
+                "copy_X": true,
+                "fit_intercept": true,
+                "n_jobs": null,
+                "positive": false,
+                "tol": 1e-06
+            },
+            "scale_numeric": true,
+            "cv_folds": 5,
+            "validation_metrics": {
+                "rmse": {
+                    "mean": 0.7205095145054943,
+                    "std": 0.013894615874098987,
+                    "fold_scores": [
+                        0.7338977899061454,
+                        0.7251670136070127,
+                        0.6972686671565598,
+                        0.7333718490009633,
+                        0.7128422528567905
+                    ]
+                },
+                "mae": {
+                    "mean": 0.5290607356851638,
+                    "std": 0.009383104376332982,
+                    "fold_scores": [
+                        0.540714074607686,
+                        0.5287898127470761,
+                        0.5127419324776362,
+                        0.5351242202355686,
+                        0.5279336383578518
+                    ]
+                },
+                "r2": {
+                    "mean": 0.611456745810643,
+                    "std": 0.012358719496266594,
+                    "fold_scores": [
+                        0.6097023914123485,
+                        0.6041134341086476,
+                        0.635431900862436,
+                        0.6007614806976957,
+                        0.6072745219720874
+                    ]
+                }
+            },
+            "training_metrics": {
+                "rmse": {
+                    "mean": 0.7195615323607546,
+                    "std": 0.0034530685008113344,
+                    "fold_scores": [
+                        0.7161740955543281,
+                        0.718626467965702,
+                        0.7252636270257024,
+                        0.7162445875378577,
+                        0.7214988837201834
+                    ]
+                },
+                "mae": {
+                    "mean": 0.528553044616926,
+                    "std": 0.002308541892075595,
+                    "fold_scores": [
+                        0.5257496309491817,
+                        0.5276091309664853,
+                        0.5325344022243317,
+                        0.527431506282147,
+                        0.5294405526624839
+                    ]
+                },
+                "r2": {
+                    "mean": 0.612662275531732,
+                    "std": 0.003056033460449007,
+                    "fold_scores": [
+                        0.6131488911003316,
+                        0.6142849226879545,
+                        0.6067457089305324,
+                        0.6154528835854496,
+                        0.6136789713543922
+                    ]
+                }
+            },
+            "mean_fit_time_seconds": 0.026980066299438478,
+            "total_time_seconds": 0.184,
+            "selected_configuration": "initial"
+        },
+        {
+            "model_name": "dummy_regressor",
+            "parameters": {
+                "constant": null,
+                "quantile": null,
+                "strategy": "mean"
+            },
+            "scale_numeric": false,
+            "cv_folds": 5,
+            "validation_metrics": {
+                "rmse": {
+                    "mean": 1.1561718526507854,
+                    "std": 0.012162799647627984,
+                    "fold_scores": [
+                        1.1749979071738705,
+                        1.1525678994829311,
+                        1.154811002626873,
+                        1.1609531997475782,
+                        1.1375292542226734
+                    ]
+                },
+                "mae": {
+                    "mean": 0.9139147454512726,
+                    "std": 0.010082428976130996,
+                    "fold_scores": [
+                        0.9257688872879016,
+                        0.9115405968400565,
+                        0.9142123552468143,
+                        0.9215605017306512,
+                        0.8964913861509393
+                    ]
+                },
+                "r2": {
+                    "mean": -0.00021537376071179004,
+                    "std": 0.00021332632634091147,
+                    "fold_scores": [
+                        -0.00045812765852049075,
+                        -6.383584008462506e-05,
+                        -4.374929674089145e-07,
+                        -0.00049147262439031,
+                        -6.299518759611544e-05
+                    ]
+                }
+            },
+            "training_metrics": {
+                "rmse": {
+                    "mean": 1.1561821509924275,
+                    "std": 0.0030367842896891453,
+                    "fold_scores": [
+                        1.1514542450342449,
+                        1.15709735565893,
+                        1.1565360176928348,
+                        1.1550122054465977,
+                        1.160810931129531
+                    ]
+                },
+                "mae": {
+                    "mean": 0.913914116796305,
+                    "std": 0.0026108746981167172,
+                    "fold_scores": [
+                        0.9097826403294528,
+                        0.9149349057751403,
+                        0.9138007283450647,
+                        0.9132064526580179,
+                        0.9178458568738499
+                    ]
+                },
+                "r2": {
+                    "mean": 0.0,
+                    "std": 0.0,
+                    "fold_scores": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                }
+            },
+            "mean_fit_time_seconds": 0.02982492446899414,
+            "total_time_seconds": 2.9718,
+            "selected_configuration": "initial"
+        }
+    ],
+    "total_experiment_time_seconds": 333.0122
+}
