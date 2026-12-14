@@ -1,0 +1,777 @@
+{
+    "dataset_overview": {
+        "rows": 7043,
+        "columns": 21,
+        "column_names": [
+            "customerID",
+            "gender",
+            "SeniorCitizen",
+            "Partner",
+            "Dependents",
+            "tenure",
+            "PhoneService",
+            "MultipleLines",
+            "InternetService",
+            "OnlineSecurity",
+            "OnlineBackup",
+            "DeviceProtection",
+            "TechSupport",
+            "StreamingTV",
+            "StreamingMovies",
+            "Contract",
+            "PaperlessBilling",
+            "PaymentMethod",
+            "MonthlyCharges",
+            "TotalCharges",
+            "Churn"
+        ],
+        "memory_usage_mb": 6.821,
+        "memory_usage_mib": 6.821
+    },
+    "task_type": "classification",
+    "target_column": "Churn",
+    "data_quality": {
+        "total_missing_values": 0,
+        "missing_values_per_column": {
+            "customerID": 0,
+            "gender": 0,
+            "SeniorCitizen": 0,
+            "Partner": 0,
+            "Dependents": 0,
+            "tenure": 0,
+            "PhoneService": 0,
+            "MultipleLines": 0,
+            "InternetService": 0,
+            "OnlineSecurity": 0,
+            "OnlineBackup": 0,
+            "DeviceProtection": 0,
+            "TechSupport": 0,
+            "StreamingTV": 0,
+            "StreamingMovies": 0,
+            "Contract": 0,
+            "PaperlessBilling": 0,
+            "PaymentMethod": 0,
+            "MonthlyCharges": 0,
+            "TotalCharges": 0,
+            "Churn": 0
+        },
+        "total_blank_values": 11,
+        "blank_values_per_column": {
+            "customerID": 0,
+            "gender": 0,
+            "SeniorCitizen": 0,
+            "Partner": 0,
+            "Dependents": 0,
+            "tenure": 0,
+            "PhoneService": 0,
+            "MultipleLines": 0,
+            "InternetService": 0,
+            "OnlineSecurity": 0,
+            "OnlineBackup": 0,
+            "DeviceProtection": 0,
+            "TechSupport": 0,
+            "StreamingTV": 0,
+            "StreamingMovies": 0,
+            "Contract": 0,
+            "PaperlessBilling": 0,
+            "PaymentMethod": 0,
+            "MonthlyCharges": 0,
+            "TotalCharges": 11,
+            "Churn": 0
+        },
+        "total_missing_including_blanks": 11,
+        "missing_including_blanks_per_column": {
+            "customerID": 0,
+            "gender": 0,
+            "SeniorCitizen": 0,
+            "Partner": 0,
+            "Dependents": 0,
+            "tenure": 0,
+            "PhoneService": 0,
+            "MultipleLines": 0,
+            "InternetService": 0,
+            "OnlineSecurity": 0,
+            "OnlineBackup": 0,
+            "DeviceProtection": 0,
+            "TechSupport": 0,
+            "StreamingTV": 0,
+            "StreamingMovies": 0,
+            "Contract": 0,
+            "PaperlessBilling": 0,
+            "PaymentMethod": 0,
+            "MonthlyCharges": 0,
+            "TotalCharges": 11,
+            "Churn": 0
+        },
+        "duplicate_rows": 0
+    },
+    "target_analysis": {
+        "target_column": "Churn",
+        "data_type": "str",
+        "unique_values": 2,
+        "missing_values": 0,
+        "task_type": "classification",
+        "class_distribution": {
+            "No": {
+                "count": 5174,
+                "percentage": 73.46
+            },
+            "Yes": {
+                "count": 1869,
+                "percentage": 26.54
+            }
+        },
+        "imbalance_ratio": 2.7683,
+        "potential_class_imbalance": true
+    },
+    "analysis_preparation": {
+        "excluded_identifiers": [
+            "customerID"
+        ],
+        "temporarily_converted_columns": [
+            "TotalCharges"
+        ],
+        "original_data_modified": false,
+        "rows_removed": 0,
+        "missing_values_imputed": false
+    },
+    "correlations": {
+        "pearson": {
+            "SeniorCitizen": {
+                "SeniorCitizen": 1.0,
+                "tenure": 0.0166,
+                "MonthlyCharges": 0.2202,
+                "TotalCharges": 0.1024
+            },
+            "tenure": {
+                "SeniorCitizen": 0.0166,
+                "tenure": 1.0,
+                "MonthlyCharges": 0.2479,
+                "TotalCharges": 0.8259
+            },
+            "MonthlyCharges": {
+                "SeniorCitizen": 0.2202,
+                "tenure": 0.2479,
+                "MonthlyCharges": 1.0,
+                "TotalCharges": 0.6511
+            },
+            "TotalCharges": {
+                "SeniorCitizen": 0.1024,
+                "tenure": 0.8259,
+                "MonthlyCharges": 0.6511,
+                "TotalCharges": 1.0
+            }
+        },
+        "spearman": {
+            "SeniorCitizen": {
+                "SeniorCitizen": 1.0,
+                "tenure": 0.0186,
+                "MonthlyCharges": 0.2211,
+                "TotalCharges": 0.1072
+            },
+            "tenure": {
+                "SeniorCitizen": 0.0186,
+                "tenure": 1.0,
+                "MonthlyCharges": 0.2764,
+                "TotalCharges": 0.8892
+            },
+            "MonthlyCharges": {
+                "SeniorCitizen": 0.2211,
+                "tenure": 0.2764,
+                "MonthlyCharges": 1.0,
+                "TotalCharges": 0.638
+            },
+            "TotalCharges": {
+                "SeniorCitizen": 0.1072,
+                "tenure": 0.8892,
+                "MonthlyCharges": 0.638,
+                "TotalCharges": 1.0
+            }
+        }
+    },
+    "distribution_skewness": {
+        "tenure": {
+            "skewness": 0.2395,
+            "direction": "right",
+            "interpretation": "approximately symmetric"
+        },
+        "MonthlyCharges": {
+            "skewness": -0.2205,
+            "direction": "left",
+            "interpretation": "approximately symmetric"
+        },
+        "TotalCharges": {
+            "skewness": 0.9616,
+            "direction": "right",
+            "interpretation": "moderately skewed"
+        }
+    },
+    "classification_analysis": {
+        "target_column": "Churn",
+        "numerical_features_by_class": {
+            "SeniorCitizen": {
+                "No": {
+                    "count": 5174,
+                    "mean": 0.1287,
+                    "median": 0.0,
+                    "std": 0.3349
+                },
+                "Yes": {
+                    "count": 1869,
+                    "mean": 0.2547,
+                    "median": 0.0,
+                    "std": 0.4358
+                }
+            },
+            "tenure": {
+                "No": {
+                    "count": 5174,
+                    "mean": 37.57,
+                    "median": 38.0,
+                    "std": 24.1138
+                },
+                "Yes": {
+                    "count": 1869,
+                    "mean": 17.9791,
+                    "median": 10.0,
+                    "std": 19.5311
+                }
+            },
+            "MonthlyCharges": {
+                "No": {
+                    "count": 5174,
+                    "mean": 61.2651,
+                    "median": 64.425,
+                    "std": 31.0926
+                },
+                "Yes": {
+                    "count": 1869,
+                    "mean": 74.4413,
+                    "median": 79.65,
+                    "std": 24.6661
+                }
+            },
+            "TotalCharges": {
+                "No": {
+                    "count": 5163,
+                    "mean": 2555.3441,
+                    "median": 1683.6,
+                    "std": 2329.457
+                },
+                "Yes": {
+                    "count": 1869,
+                    "mean": 1531.7961,
+                    "median": 703.55,
+                    "std": 1890.823
+                }
+            }
+        }
+    },
+    "categorical_relationships": {
+        "gender": {
+            "Female": {
+                "total_observations": 3488,
+                "class_counts": {
+                    "No": 2549,
+                    "Yes": 939
+                },
+                "class_percentages": {
+                    "No": 73.08,
+                    "Yes": 26.92
+                }
+            },
+            "Male": {
+                "total_observations": 3555,
+                "class_counts": {
+                    "No": 2625,
+                    "Yes": 930
+                },
+                "class_percentages": {
+                    "No": 73.84,
+                    "Yes": 26.16
+                }
+            }
+        },
+        "Partner": {
+            "No": {
+                "total_observations": 3641,
+                "class_counts": {
+                    "No": 2441,
+                    "Yes": 1200
+                },
+                "class_percentages": {
+                    "No": 67.04,
+                    "Yes": 32.96
+                }
+            },
+            "Yes": {
+                "total_observations": 3402,
+                "class_counts": {
+                    "No": 2733,
+                    "Yes": 669
+                },
+                "class_percentages": {
+                    "No": 80.34,
+                    "Yes": 19.66
+                }
+            }
+        },
+        "Dependents": {
+            "No": {
+                "total_observations": 4933,
+                "class_counts": {
+                    "No": 3390,
+                    "Yes": 1543
+                },
+                "class_percentages": {
+                    "No": 68.72,
+                    "Yes": 31.28
+                }
+            },
+            "Yes": {
+                "total_observations": 2110,
+                "class_counts": {
+                    "No": 1784,
+                    "Yes": 326
+                },
+                "class_percentages": {
+                    "No": 84.55,
+                    "Yes": 15.45
+                }
+            }
+        },
+        "PhoneService": {
+            "No": {
+                "total_observations": 682,
+                "class_counts": {
+                    "No": 512,
+                    "Yes": 170
+                },
+                "class_percentages": {
+                    "No": 75.07,
+                    "Yes": 24.93
+                }
+            },
+            "Yes": {
+                "total_observations": 6361,
+                "class_counts": {
+                    "No": 4662,
+                    "Yes": 1699
+                },
+                "class_percentages": {
+                    "No": 73.29,
+                    "Yes": 26.71
+                }
+            }
+        },
+        "MultipleLines": {
+            "No": {
+                "total_observations": 3390,
+                "class_counts": {
+                    "No": 2541,
+                    "Yes": 849
+                },
+                "class_percentages": {
+                    "No": 74.96,
+                    "Yes": 25.04
+                }
+            },
+            "No phone service": {
+                "total_observations": 682,
+                "class_counts": {
+                    "No": 512,
+                    "Yes": 170
+                },
+                "class_percentages": {
+                    "No": 75.07,
+                    "Yes": 24.93
+                }
+            },
+            "Yes": {
+                "total_observations": 2971,
+                "class_counts": {
+                    "No": 2121,
+                    "Yes": 850
+                },
+                "class_percentages": {
+                    "No": 71.39,
+                    "Yes": 28.61
+                }
+            }
+        },
+        "InternetService": {
+            "DSL": {
+                "total_observations": 2421,
+                "class_counts": {
+                    "No": 1962,
+                    "Yes": 459
+                },
+                "class_percentages": {
+                    "No": 81.04,
+                    "Yes": 18.96
+                }
+            },
+            "Fiber optic": {
+                "total_observations": 3096,
+                "class_counts": {
+                    "No": 1799,
+                    "Yes": 1297
+                },
+                "class_percentages": {
+                    "No": 58.11,
+                    "Yes": 41.89
+                }
+            },
+            "No": {
+                "total_observations": 1526,
+                "class_counts": {
+                    "No": 1413,
+                    "Yes": 113
+                },
+                "class_percentages": {
+                    "No": 92.6,
+                    "Yes": 7.4
+                }
+            }
+        },
+        "OnlineSecurity": {
+            "No": {
+                "total_observations": 3498,
+                "class_counts": {
+                    "No": 2037,
+                    "Yes": 1461
+                },
+                "class_percentages": {
+                    "No": 58.23,
+                    "Yes": 41.77
+                }
+            },
+            "No internet service": {
+                "total_observations": 1526,
+                "class_counts": {
+                    "No": 1413,
+                    "Yes": 113
+                },
+                "class_percentages": {
+                    "No": 92.6,
+                    "Yes": 7.4
+                }
+            },
+            "Yes": {
+                "total_observations": 2019,
+                "class_counts": {
+                    "No": 1724,
+                    "Yes": 295
+                },
+                "class_percentages": {
+                    "No": 85.39,
+                    "Yes": 14.61
+                }
+            }
+        },
+        "OnlineBackup": {
+            "No": {
+                "total_observations": 3088,
+                "class_counts": {
+                    "No": 1855,
+                    "Yes": 1233
+                },
+                "class_percentages": {
+                    "No": 60.07,
+                    "Yes": 39.93
+                }
+            },
+            "No internet service": {
+                "total_observations": 1526,
+                "class_counts": {
+                    "No": 1413,
+                    "Yes": 113
+                },
+                "class_percentages": {
+                    "No": 92.6,
+                    "Yes": 7.4
+                }
+            },
+            "Yes": {
+                "total_observations": 2429,
+                "class_counts": {
+                    "No": 1906,
+                    "Yes": 523
+                },
+                "class_percentages": {
+                    "No": 78.47,
+                    "Yes": 21.53
+                }
+            }
+        },
+        "DeviceProtection": {
+            "No": {
+                "total_observations": 3095,
+                "class_counts": {
+                    "No": 1884,
+                    "Yes": 1211
+                },
+                "class_percentages": {
+                    "No": 60.87,
+                    "Yes": 39.13
+                }
+            },
+            "No internet service": {
+                "total_observations": 1526,
+                "class_counts": {
+                    "No": 1413,
+                    "Yes": 113
+                },
+                "class_percentages": {
+                    "No": 92.6,
+                    "Yes": 7.4
+                }
+            },
+            "Yes": {
+                "total_observations": 2422,
+                "class_counts": {
+                    "No": 1877,
+                    "Yes": 545
+                },
+                "class_percentages": {
+                    "No": 77.5,
+                    "Yes": 22.5
+                }
+            }
+        },
+        "TechSupport": {
+            "No": {
+                "total_observations": 3473,
+                "class_counts": {
+                    "No": 2027,
+                    "Yes": 1446
+                },
+                "class_percentages": {
+                    "No": 58.36,
+                    "Yes": 41.64
+                }
+            },
+            "No internet service": {
+                "total_observations": 1526,
+                "class_counts": {
+                    "No": 1413,
+                    "Yes": 113
+                },
+                "class_percentages": {
+                    "No": 92.6,
+                    "Yes": 7.4
+                }
+            },
+            "Yes": {
+                "total_observations": 2044,
+                "class_counts": {
+                    "No": 1734,
+                    "Yes": 310
+                },
+                "class_percentages": {
+                    "No": 84.83,
+                    "Yes": 15.17
+                }
+            }
+        },
+        "StreamingTV": {
+            "No": {
+                "total_observations": 2810,
+                "class_counts": {
+                    "No": 1868,
+                    "Yes": 942
+                },
+                "class_percentages": {
+                    "No": 66.48,
+                    "Yes": 33.52
+                }
+            },
+            "No internet service": {
+                "total_observations": 1526,
+                "class_counts": {
+                    "No": 1413,
+                    "Yes": 113
+                },
+                "class_percentages": {
+                    "No": 92.6,
+                    "Yes": 7.4
+                }
+            },
+            "Yes": {
+                "total_observations": 2707,
+                "class_counts": {
+                    "No": 1893,
+                    "Yes": 814
+                },
+                "class_percentages": {
+                    "No": 69.93,
+                    "Yes": 30.07
+                }
+            }
+        },
+        "StreamingMovies": {
+            "No": {
+                "total_observations": 2785,
+                "class_counts": {
+                    "No": 1847,
+                    "Yes": 938
+                },
+                "class_percentages": {
+                    "No": 66.32,
+                    "Yes": 33.68
+                }
+            },
+            "No internet service": {
+                "total_observations": 1526,
+                "class_counts": {
+                    "No": 1413,
+                    "Yes": 113
+                },
+                "class_percentages": {
+                    "No": 92.6,
+                    "Yes": 7.4
+                }
+            },
+            "Yes": {
+                "total_observations": 2732,
+                "class_counts": {
+                    "No": 1914,
+                    "Yes": 818
+                },
+                "class_percentages": {
+                    "No": 70.06,
+                    "Yes": 29.94
+                }
+            }
+        },
+        "Contract": {
+            "Month-to-month": {
+                "total_observations": 3875,
+                "class_counts": {
+                    "No": 2220,
+                    "Yes": 1655
+                },
+                "class_percentages": {
+                    "No": 57.29,
+                    "Yes": 42.71
+                }
+            },
+            "One year": {
+                "total_observations": 1473,
+                "class_counts": {
+                    "No": 1307,
+                    "Yes": 166
+                },
+                "class_percentages": {
+                    "No": 88.73,
+                    "Yes": 11.27
+                }
+            },
+            "Two year": {
+                "total_observations": 1695,
+                "class_counts": {
+                    "No": 1647,
+                    "Yes": 48
+                },
+                "class_percentages": {
+                    "No": 97.17,
+                    "Yes": 2.83
+                }
+            }
+        },
+        "PaperlessBilling": {
+            "No": {
+                "total_observations": 2872,
+                "class_counts": {
+                    "No": 2403,
+                    "Yes": 469
+                },
+                "class_percentages": {
+                    "No": 83.67,
+                    "Yes": 16.33
+                }
+            },
+            "Yes": {
+                "total_observations": 4171,
+                "class_counts": {
+                    "No": 2771,
+                    "Yes": 1400
+                },
+                "class_percentages": {
+                    "No": 66.43,
+                    "Yes": 33.57
+                }
+            }
+        },
+        "PaymentMethod": {
+            "Bank transfer (automatic)": {
+                "total_observations": 1544,
+                "class_counts": {
+                    "No": 1286,
+                    "Yes": 258
+                },
+                "class_percentages": {
+                    "No": 83.29,
+                    "Yes": 16.71
+                }
+            },
+            "Credit card (automatic)": {
+                "total_observations": 1522,
+                "class_counts": {
+                    "No": 1290,
+                    "Yes": 232
+                },
+                "class_percentages": {
+                    "No": 84.76,
+                    "Yes": 15.24
+                }
+            },
+            "Electronic check": {
+                "total_observations": 2365,
+                "class_counts": {
+                    "No": 1294,
+                    "Yes": 1071
+                },
+                "class_percentages": {
+                    "No": 54.71,
+                    "Yes": 45.29
+                }
+            },
+            "Mailed check": {
+                "total_observations": 1612,
+                "class_counts": {
+                    "No": 1304,
+                    "Yes": 308
+                },
+                "class_percentages": {
+                    "No": 80.89,
+                    "Yes": 19.11
+                }
+            }
+        },
+        "SeniorCitizen": {
+            "0": {
+                "total_observations": 5901,
+                "class_counts": {
+                    "No": 4508,
+                    "Yes": 1393
+                },
+                "class_percentages": {
+                    "No": 76.39,
+                    "Yes": 23.61
+                }
+            },
+            "1": {
+                "total_observations": 1142,
+                "class_counts": {
+                    "No": 666,
+                    "Yes": 476
+                },
+                "class_percentages": {
+                    "No": 58.32,
+                    "Yes": 41.68
+                }
+            }
+        }
+    }
+}

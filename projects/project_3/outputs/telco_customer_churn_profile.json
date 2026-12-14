@@ -1,0 +1,602 @@
+{
+    "dataset_overview": {
+        "rows": 7043,
+        "columns": 21,
+        "column_names": [
+            "customerID",
+            "gender",
+            "SeniorCitizen",
+            "Partner",
+            "Dependents",
+            "tenure",
+            "PhoneService",
+            "MultipleLines",
+            "InternetService",
+            "OnlineSecurity",
+            "OnlineBackup",
+            "DeviceProtection",
+            "TechSupport",
+            "StreamingTV",
+            "StreamingMovies",
+            "Contract",
+            "PaperlessBilling",
+            "PaymentMethod",
+            "MonthlyCharges",
+            "TotalCharges",
+            "Churn"
+        ],
+        "memory_usage_mb": 6.821,
+        "memory_usage_mib": 6.821
+    },
+    "feature_types": {
+        "numerical": [
+            "SeniorCitizen",
+            "tenure",
+            "MonthlyCharges"
+        ],
+        "categorical": [
+            "customerID",
+            "gender",
+            "Partner",
+            "Dependents",
+            "PhoneService",
+            "MultipleLines",
+            "InternetService",
+            "OnlineSecurity",
+            "OnlineBackup",
+            "DeviceProtection",
+            "TechSupport",
+            "StreamingTV",
+            "StreamingMovies",
+            "Contract",
+            "PaperlessBilling",
+            "PaymentMethod",
+            "TotalCharges",
+            "Churn"
+        ],
+        "data_types": {
+            "customerID": "str",
+            "gender": "str",
+            "SeniorCitizen": "int64",
+            "Partner": "str",
+            "Dependents": "str",
+            "tenure": "int64",
+            "PhoneService": "str",
+            "MultipleLines": "str",
+            "InternetService": "str",
+            "OnlineSecurity": "str",
+            "OnlineBackup": "str",
+            "DeviceProtection": "str",
+            "TechSupport": "str",
+            "StreamingTV": "str",
+            "StreamingMovies": "str",
+            "Contract": "str",
+            "PaperlessBilling": "str",
+            "PaymentMethod": "str",
+            "MonthlyCharges": "float64",
+            "TotalCharges": "str",
+            "Churn": "str"
+        },
+        "potential_numeric_strings": {
+            "TotalCharges": {
+                "nonblank_values": 7032,
+                "convertible_values": 7032,
+                "conversion_ratio": 1.0,
+                "suggested_type": "numeric"
+            }
+        }
+    },
+    "data_quality": {
+        "total_missing_values": 0,
+        "missing_values_per_column": {
+            "customerID": 0,
+            "gender": 0,
+            "SeniorCitizen": 0,
+            "Partner": 0,
+            "Dependents": 0,
+            "tenure": 0,
+            "PhoneService": 0,
+            "MultipleLines": 0,
+            "InternetService": 0,
+            "OnlineSecurity": 0,
+            "OnlineBackup": 0,
+            "DeviceProtection": 0,
+            "TechSupport": 0,
+            "StreamingTV": 0,
+            "StreamingMovies": 0,
+            "Contract": 0,
+            "PaperlessBilling": 0,
+            "PaymentMethod": 0,
+            "MonthlyCharges": 0,
+            "TotalCharges": 0,
+            "Churn": 0
+        },
+        "total_blank_values": 11,
+        "blank_values_per_column": {
+            "customerID": 0,
+            "gender": 0,
+            "SeniorCitizen": 0,
+            "Partner": 0,
+            "Dependents": 0,
+            "tenure": 0,
+            "PhoneService": 0,
+            "MultipleLines": 0,
+            "InternetService": 0,
+            "OnlineSecurity": 0,
+            "OnlineBackup": 0,
+            "DeviceProtection": 0,
+            "TechSupport": 0,
+            "StreamingTV": 0,
+            "StreamingMovies": 0,
+            "Contract": 0,
+            "PaperlessBilling": 0,
+            "PaymentMethod": 0,
+            "MonthlyCharges": 0,
+            "TotalCharges": 11,
+            "Churn": 0
+        },
+        "total_missing_including_blanks": 11,
+        "missing_including_blanks_per_column": {
+            "customerID": 0,
+            "gender": 0,
+            "SeniorCitizen": 0,
+            "Partner": 0,
+            "Dependents": 0,
+            "tenure": 0,
+            "PhoneService": 0,
+            "MultipleLines": 0,
+            "InternetService": 0,
+            "OnlineSecurity": 0,
+            "OnlineBackup": 0,
+            "DeviceProtection": 0,
+            "TechSupport": 0,
+            "StreamingTV": 0,
+            "StreamingMovies": 0,
+            "Contract": 0,
+            "PaperlessBilling": 0,
+            "PaymentMethod": 0,
+            "MonthlyCharges": 0,
+            "TotalCharges": 11,
+            "Churn": 0
+        },
+        "duplicate_rows": 0
+    },
+    "feature_cardinality": {
+        "customerID": {
+            "unique_values": 7043,
+            "uniqueness_ratio": 1.0
+        },
+        "gender": {
+            "unique_values": 2,
+            "uniqueness_ratio": 0.0003
+        },
+        "SeniorCitizen": {
+            "unique_values": 2,
+            "uniqueness_ratio": 0.0003
+        },
+        "Partner": {
+            "unique_values": 2,
+            "uniqueness_ratio": 0.0003
+        },
+        "Dependents": {
+            "unique_values": 2,
+            "uniqueness_ratio": 0.0003
+        },
+        "tenure": {
+            "unique_values": 73,
+            "uniqueness_ratio": 0.0104
+        },
+        "PhoneService": {
+            "unique_values": 2,
+            "uniqueness_ratio": 0.0003
+        },
+        "MultipleLines": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "InternetService": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "OnlineSecurity": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "OnlineBackup": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "DeviceProtection": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "TechSupport": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "StreamingTV": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "StreamingMovies": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "Contract": {
+            "unique_values": 3,
+            "uniqueness_ratio": 0.0004
+        },
+        "PaperlessBilling": {
+            "unique_values": 2,
+            "uniqueness_ratio": 0.0003
+        },
+        "PaymentMethod": {
+            "unique_values": 4,
+            "uniqueness_ratio": 0.0006
+        },
+        "MonthlyCharges": {
+            "unique_values": 1585,
+            "uniqueness_ratio": 0.225
+        },
+        "TotalCharges": {
+            "unique_values": 6531,
+            "uniqueness_ratio": 0.9273
+        },
+        "Churn": {
+            "unique_values": 2,
+            "uniqueness_ratio": 0.0003
+        }
+    },
+    "potential_identifiers": [
+        "customerID"
+    ],
+    "descriptive_statistics": {
+        "SeniorCitizen": {
+            "count": 7043.0,
+            "mean": 0.1621,
+            "std": 0.3686,
+            "min": 0.0,
+            "25%": 0.0,
+            "50%": 0.0,
+            "75%": 0.0,
+            "max": 1.0
+        },
+        "tenure": {
+            "count": 7043.0,
+            "mean": 32.3711,
+            "std": 24.5595,
+            "min": 0.0,
+            "25%": 9.0,
+            "50%": 29.0,
+            "75%": 55.0,
+            "max": 72.0
+        },
+        "MonthlyCharges": {
+            "count": 7043.0,
+            "mean": 64.7617,
+            "std": 30.09,
+            "min": 18.25,
+            "25%": 35.5,
+            "50%": 70.35,
+            "75%": 89.85,
+            "max": 118.75
+        }
+    },
+    "categorical_distributions": {
+        "customerID": {
+            "unique_values": 7043,
+            "distribution_omitted": true
+        },
+        "gender": {
+            "unique_values": 2,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "Male": {
+                    "count": 3555,
+                    "percentage": 50.48
+                },
+                "Female": {
+                    "count": 3488,
+                    "percentage": 49.52
+                }
+            }
+        },
+        "Partner": {
+            "unique_values": 2,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 3641,
+                    "percentage": 51.7
+                },
+                "Yes": {
+                    "count": 3402,
+                    "percentage": 48.3
+                }
+            }
+        },
+        "Dependents": {
+            "unique_values": 2,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 4933,
+                    "percentage": 70.04
+                },
+                "Yes": {
+                    "count": 2110,
+                    "percentage": 29.96
+                }
+            }
+        },
+        "PhoneService": {
+            "unique_values": 2,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "Yes": {
+                    "count": 6361,
+                    "percentage": 90.32
+                },
+                "No": {
+                    "count": 682,
+                    "percentage": 9.68
+                }
+            }
+        },
+        "MultipleLines": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 3390,
+                    "percentage": 48.13
+                },
+                "Yes": {
+                    "count": 2971,
+                    "percentage": 42.18
+                },
+                "No phone service": {
+                    "count": 682,
+                    "percentage": 9.68
+                }
+            }
+        },
+        "InternetService": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "Fiber optic": {
+                    "count": 3096,
+                    "percentage": 43.96
+                },
+                "DSL": {
+                    "count": 2421,
+                    "percentage": 34.37
+                },
+                "No": {
+                    "count": 1526,
+                    "percentage": 21.67
+                }
+            }
+        },
+        "OnlineSecurity": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 3498,
+                    "percentage": 49.67
+                },
+                "Yes": {
+                    "count": 2019,
+                    "percentage": 28.67
+                },
+                "No internet service": {
+                    "count": 1526,
+                    "percentage": 21.67
+                }
+            }
+        },
+        "OnlineBackup": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 3088,
+                    "percentage": 43.84
+                },
+                "Yes": {
+                    "count": 2429,
+                    "percentage": 34.49
+                },
+                "No internet service": {
+                    "count": 1526,
+                    "percentage": 21.67
+                }
+            }
+        },
+        "DeviceProtection": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 3095,
+                    "percentage": 43.94
+                },
+                "Yes": {
+                    "count": 2422,
+                    "percentage": 34.39
+                },
+                "No internet service": {
+                    "count": 1526,
+                    "percentage": 21.67
+                }
+            }
+        },
+        "TechSupport": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 3473,
+                    "percentage": 49.31
+                },
+                "Yes": {
+                    "count": 2044,
+                    "percentage": 29.02
+                },
+                "No internet service": {
+                    "count": 1526,
+                    "percentage": 21.67
+                }
+            }
+        },
+        "StreamingTV": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 2810,
+                    "percentage": 39.9
+                },
+                "Yes": {
+                    "count": 2707,
+                    "percentage": 38.44
+                },
+                "No internet service": {
+                    "count": 1526,
+                    "percentage": 21.67
+                }
+            }
+        },
+        "StreamingMovies": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 2785,
+                    "percentage": 39.54
+                },
+                "Yes": {
+                    "count": 2732,
+                    "percentage": 38.79
+                },
+                "No internet service": {
+                    "count": 1526,
+                    "percentage": 21.67
+                }
+            }
+        },
+        "Contract": {
+            "unique_values": 3,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "Month-to-month": {
+                    "count": 3875,
+                    "percentage": 55.02
+                },
+                "Two year": {
+                    "count": 1695,
+                    "percentage": 24.07
+                },
+                "One year": {
+                    "count": 1473,
+                    "percentage": 20.91
+                }
+            }
+        },
+        "PaperlessBilling": {
+            "unique_values": 2,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "Yes": {
+                    "count": 4171,
+                    "percentage": 59.22
+                },
+                "No": {
+                    "count": 2872,
+                    "percentage": 40.78
+                }
+            }
+        },
+        "PaymentMethod": {
+            "unique_values": 4,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "Electronic check": {
+                    "count": 2365,
+                    "percentage": 33.58
+                },
+                "Mailed check": {
+                    "count": 1612,
+                    "percentage": 22.89
+                },
+                "Bank transfer (automatic)": {
+                    "count": 1544,
+                    "percentage": 21.92
+                },
+                "Credit card (automatic)": {
+                    "count": 1522,
+                    "percentage": 21.61
+                }
+            }
+        },
+        "TotalCharges": {
+            "unique_values": 6530,
+            "distribution_omitted": true
+        },
+        "Churn": {
+            "unique_values": 2,
+            "missing_or_blank": 0,
+            "top_categories": {
+                "No": {
+                    "count": 5174,
+                    "percentage": 73.46
+                },
+                "Yes": {
+                    "count": 1869,
+                    "percentage": 26.54
+                }
+            }
+        }
+    },
+    "potential_outliers": {
+        "tenure": {
+            "q1": 9.0,
+            "q3": 55.0,
+            "iqr": 46.0,
+            "lower_bound": -60.0,
+            "upper_bound": 124.0,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        "MonthlyCharges": {
+            "q1": 35.5,
+            "q3": 89.85,
+            "iqr": 54.35,
+            "lower_bound": -46.025,
+            "upper_bound": 171.375,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        }
+    },
+    "target_analysis": {
+        "target_column": "Churn",
+        "data_type": "str",
+        "unique_values": 2,
+        "missing_values": 0,
+        "task_type": "classification",
+        "class_distribution": {
+            "No": {
+                "count": 5174,
+                "percentage": 73.46
+            },
+            "Yes": {
+                "count": 1869,
+                "percentage": 26.54
+            }
+        },
+        "imbalance_ratio": 2.7683,
+        "potential_class_imbalance": true
+    }
+}

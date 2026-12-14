@@ -13,7 +13,8 @@
             "Longitude",
             "MedHouseVal"
         ],
-        "memory_usage_mb": 1.4174
+        "memory_usage_mb": 1.4174,
+        "memory_usage_mib": 1.4174
     },
     "feature_types": {
         "numerical": [
@@ -38,7 +39,8 @@
             "Latitude": "float64",
             "Longitude": "float64",
             "MedHouseVal": "float64"
-        }
+        },
+        "potential_numeric_strings": {}
     },
     "data_quality": {
         "total_missing_values": 0,
@@ -53,8 +55,71 @@
             "Longitude": 0,
             "MedHouseVal": 0
         },
+        "total_blank_values": 0,
+        "blank_values_per_column": {
+            "MedInc": 0,
+            "HouseAge": 0,
+            "AveRooms": 0,
+            "AveBedrms": 0,
+            "Population": 0,
+            "AveOccup": 0,
+            "Latitude": 0,
+            "Longitude": 0,
+            "MedHouseVal": 0
+        },
+        "total_missing_including_blanks": 0,
+        "missing_including_blanks_per_column": {
+            "MedInc": 0,
+            "HouseAge": 0,
+            "AveRooms": 0,
+            "AveBedrms": 0,
+            "Population": 0,
+            "AveOccup": 0,
+            "Latitude": 0,
+            "Longitude": 0,
+            "MedHouseVal": 0
+        },
         "duplicate_rows": 0
     },
+    "feature_cardinality": {
+        "MedInc": {
+            "unique_values": 12928,
+            "uniqueness_ratio": 0.6264
+        },
+        "HouseAge": {
+            "unique_values": 52,
+            "uniqueness_ratio": 0.0025
+        },
+        "AveRooms": {
+            "unique_values": 19392,
+            "uniqueness_ratio": 0.9395
+        },
+        "AveBedrms": {
+            "unique_values": 14233,
+            "uniqueness_ratio": 0.6896
+        },
+        "Population": {
+            "unique_values": 3888,
+            "uniqueness_ratio": 0.1884
+        },
+        "AveOccup": {
+            "unique_values": 18841,
+            "uniqueness_ratio": 0.9128
+        },
+        "Latitude": {
+            "unique_values": 862,
+            "uniqueness_ratio": 0.0418
+        },
+        "Longitude": {
+            "unique_values": 844,
+            "uniqueness_ratio": 0.0409
+        },
+        "MedHouseVal": {
+            "unique_values": 3842,
+            "uniqueness_ratio": 0.1861
+        }
+    },
+    "potential_identifiers": [],
     "descriptive_statistics": {
         "MedInc": {
             "count": 20640.0,
@@ -137,6 +202,107 @@
             "max": -114.31
         },
         "MedHouseVal": {
+            "count": 20640.0,
+            "mean": 2.0686,
+            "std": 1.154,
+            "min": 0.15,
+            "25%": 1.196,
+            "50%": 1.797,
+            "75%": 2.6472,
+            "max": 5.0
+        }
+    },
+    "categorical_distributions": {},
+    "potential_outliers": {
+        "MedInc": {
+            "q1": 2.5634,
+            "q3": 4.7432,
+            "iqr": 2.1799,
+            "lower_bound": -0.7064,
+            "upper_bound": 8.013,
+            "outlier_count": 681,
+            "outlier_percentage": 3.3
+        },
+        "HouseAge": {
+            "q1": 18.0,
+            "q3": 37.0,
+            "iqr": 19.0,
+            "lower_bound": -10.5,
+            "upper_bound": 65.5,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        "AveRooms": {
+            "q1": 4.4407,
+            "q3": 6.0524,
+            "iqr": 1.6117,
+            "lower_bound": 2.0232,
+            "upper_bound": 8.4699,
+            "outlier_count": 511,
+            "outlier_percentage": 2.48
+        },
+        "AveBedrms": {
+            "q1": 1.0061,
+            "q3": 1.0995,
+            "iqr": 0.0934,
+            "lower_bound": 0.8659,
+            "upper_bound": 1.2397,
+            "outlier_count": 1424,
+            "outlier_percentage": 6.9
+        },
+        "Population": {
+            "q1": 787.0,
+            "q3": 1725.0,
+            "iqr": 938.0,
+            "lower_bound": -620.0,
+            "upper_bound": 3132.0,
+            "outlier_count": 1196,
+            "outlier_percentage": 5.79
+        },
+        "AveOccup": {
+            "q1": 2.4297,
+            "q3": 3.2823,
+            "iqr": 0.8525,
+            "lower_bound": 1.151,
+            "upper_bound": 4.561,
+            "outlier_count": 711,
+            "outlier_percentage": 3.44
+        },
+        "Latitude": {
+            "q1": 33.93,
+            "q3": 37.71,
+            "iqr": 3.78,
+            "lower_bound": 28.26,
+            "upper_bound": 43.38,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        "Longitude": {
+            "q1": -121.8,
+            "q3": -118.01,
+            "iqr": 3.79,
+            "lower_bound": -127.485,
+            "upper_bound": -112.325,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        "MedHouseVal": {
+            "q1": 1.196,
+            "q3": 2.6472,
+            "iqr": 1.4512,
+            "lower_bound": -0.9809,
+            "upper_bound": 4.8241,
+            "outlier_count": 1071,
+            "outlier_percentage": 5.19
+        }
+    },
+    "target_analysis": {
+        "target_column": "MedHouseVal",
+        "data_type": "float64",
+        "unique_values": 3842,
+        "missing_values": 0,
+        "task_type": "regression",
+        "descriptive_statistics": {
             "count": 20640.0,
             "mean": 2.0686,
             "std": 1.154,

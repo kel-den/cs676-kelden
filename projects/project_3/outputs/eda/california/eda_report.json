@@ -1,0 +1,388 @@
+{
+    "dataset_overview": {
+        "rows": 20640,
+        "columns": 9,
+        "column_names": [
+            "MedInc",
+            "HouseAge",
+            "AveRooms",
+            "AveBedrms",
+            "Population",
+            "AveOccup",
+            "Latitude",
+            "Longitude",
+            "MedHouseVal"
+        ],
+        "memory_usage_mb": 1.4174,
+        "memory_usage_mib": 1.4174
+    },
+    "task_type": "regression",
+    "target_column": "MedHouseVal",
+    "data_quality": {
+        "total_missing_values": 0,
+        "missing_values_per_column": {
+            "MedInc": 0,
+            "HouseAge": 0,
+            "AveRooms": 0,
+            "AveBedrms": 0,
+            "Population": 0,
+            "AveOccup": 0,
+            "Latitude": 0,
+            "Longitude": 0,
+            "MedHouseVal": 0
+        },
+        "total_blank_values": 0,
+        "blank_values_per_column": {
+            "MedInc": 0,
+            "HouseAge": 0,
+            "AveRooms": 0,
+            "AveBedrms": 0,
+            "Population": 0,
+            "AveOccup": 0,
+            "Latitude": 0,
+            "Longitude": 0,
+            "MedHouseVal": 0
+        },
+        "total_missing_including_blanks": 0,
+        "missing_including_blanks_per_column": {
+            "MedInc": 0,
+            "HouseAge": 0,
+            "AveRooms": 0,
+            "AveBedrms": 0,
+            "Population": 0,
+            "AveOccup": 0,
+            "Latitude": 0,
+            "Longitude": 0,
+            "MedHouseVal": 0
+        },
+        "duplicate_rows": 0
+    },
+    "target_analysis": {
+        "target_column": "MedHouseVal",
+        "data_type": "float64",
+        "unique_values": 3842,
+        "missing_values": 0,
+        "task_type": "regression",
+        "descriptive_statistics": {
+            "count": 20640.0,
+            "mean": 2.0686,
+            "std": 1.154,
+            "min": 0.15,
+            "25%": 1.196,
+            "50%": 1.797,
+            "75%": 2.6472,
+            "max": 5.0
+        }
+    },
+    "analysis_preparation": {
+        "excluded_identifiers": [],
+        "temporarily_converted_columns": [],
+        "original_data_modified": false,
+        "rows_removed": 0,
+        "missing_values_imputed": false
+    },
+    "correlations": {
+        "pearson": {
+            "MedInc": {
+                "MedInc": 1.0,
+                "HouseAge": -0.119,
+                "AveRooms": 0.3269,
+                "AveBedrms": -0.062,
+                "Population": 0.0048,
+                "AveOccup": 0.0188,
+                "Latitude": -0.0798,
+                "Longitude": -0.0152,
+                "MedHouseVal": 0.6881
+            },
+            "HouseAge": {
+                "MedInc": -0.119,
+                "HouseAge": 1.0,
+                "AveRooms": -0.1533,
+                "AveBedrms": -0.0777,
+                "Population": -0.2962,
+                "AveOccup": 0.0132,
+                "Latitude": 0.0112,
+                "Longitude": -0.1082,
+                "MedHouseVal": 0.1056
+            },
+            "AveRooms": {
+                "MedInc": 0.3269,
+                "HouseAge": -0.1533,
+                "AveRooms": 1.0,
+                "AveBedrms": 0.8476,
+                "Population": -0.0722,
+                "AveOccup": -0.0049,
+                "Latitude": 0.1064,
+                "Longitude": -0.0275,
+                "MedHouseVal": 0.1519
+            },
+            "AveBedrms": {
+                "MedInc": -0.062,
+                "HouseAge": -0.0777,
+                "AveRooms": 0.8476,
+                "AveBedrms": 1.0,
+                "Population": -0.0662,
+                "AveOccup": -0.0062,
+                "Latitude": 0.0697,
+                "Longitude": 0.0133,
+                "MedHouseVal": -0.0467
+            },
+            "Population": {
+                "MedInc": 0.0048,
+                "HouseAge": -0.2962,
+                "AveRooms": -0.0722,
+                "AveBedrms": -0.0662,
+                "Population": 1.0,
+                "AveOccup": 0.0699,
+                "Latitude": -0.1088,
+                "Longitude": 0.0998,
+                "MedHouseVal": -0.0246
+            },
+            "AveOccup": {
+                "MedInc": 0.0188,
+                "HouseAge": 0.0132,
+                "AveRooms": -0.0049,
+                "AveBedrms": -0.0062,
+                "Population": 0.0699,
+                "AveOccup": 1.0,
+                "Latitude": 0.0024,
+                "Longitude": 0.0025,
+                "MedHouseVal": -0.0237
+            },
+            "Latitude": {
+                "MedInc": -0.0798,
+                "HouseAge": 0.0112,
+                "AveRooms": 0.1064,
+                "AveBedrms": 0.0697,
+                "Population": -0.1088,
+                "AveOccup": 0.0024,
+                "Latitude": 1.0,
+                "Longitude": -0.9247,
+                "MedHouseVal": -0.1442
+            },
+            "Longitude": {
+                "MedInc": -0.0152,
+                "HouseAge": -0.1082,
+                "AveRooms": -0.0275,
+                "AveBedrms": 0.0133,
+                "Population": 0.0998,
+                "AveOccup": 0.0025,
+                "Latitude": -0.9247,
+                "Longitude": 1.0,
+                "MedHouseVal": -0.046
+            },
+            "MedHouseVal": {
+                "MedInc": 0.6881,
+                "HouseAge": 0.1056,
+                "AveRooms": 0.1519,
+                "AveBedrms": -0.0467,
+                "Population": -0.0246,
+                "AveOccup": -0.0237,
+                "Latitude": -0.1442,
+                "Longitude": -0.046,
+                "MedHouseVal": 1.0
+            }
+        },
+        "spearman": {
+            "MedInc": {
+                "MedInc": 1.0,
+                "HouseAge": -0.1473,
+                "AveRooms": 0.6437,
+                "AveBedrms": -0.2524,
+                "Population": 0.0063,
+                "AveOccup": -0.0442,
+                "Latitude": -0.088,
+                "Longitude": -0.0099,
+                "MedHouseVal": 0.6768
+            },
+            "HouseAge": {
+                "MedInc": -0.1473,
+                "HouseAge": 1.0,
+                "AveRooms": -0.2314,
+                "AveBedrms": -0.121,
+                "Population": -0.2839,
+                "AveOccup": -0.0248,
+                "Latitude": 0.0324,
+                "Longitude": -0.1508,
+                "MedHouseVal": 0.0749
+            },
+            "AveRooms": {
+                "MedInc": 0.6437,
+                "HouseAge": -0.2314,
+                "AveRooms": 1.0,
+                "AveBedrms": 0.082,
+                "Population": -0.1054,
+                "AveOccup": 0.0188,
+                "Latitude": 0.1271,
+                "Longitude": -0.0448,
+                "MedHouseVal": 0.2634
+            },
+            "AveBedrms": {
+                "MedInc": -0.2524,
+                "HouseAge": -0.121,
+                "AveRooms": 0.082,
+                "AveBedrms": 1.0,
+                "Population": 0.027,
+                "AveOccup": -0.1323,
+                "Latitude": 0.0472,
+                "Longitude": 0.0109,
+                "MedHouseVal": -0.1252
+            },
+            "Population": {
+                "MedInc": 0.0063,
+                "HouseAge": -0.2839,
+                "AveRooms": -0.1054,
+                "AveBedrms": 0.027,
+                "Population": 1.0,
+                "AveOccup": 0.2423,
+                "Latitude": -0.1236,
+                "Longitude": 0.1235,
+                "MedHouseVal": 0.0038
+            },
+            "AveOccup": {
+                "MedInc": -0.0442,
+                "HouseAge": -0.0248,
+                "AveRooms": 0.0188,
+                "AveBedrms": -0.1323,
+                "Population": 0.2423,
+                "AveOccup": 1.0,
+                "Latitude": -0.151,
+                "Longitude": 0.1815,
+                "MedHouseVal": -0.2566
+            },
+            "Latitude": {
+                "MedInc": -0.088,
+                "HouseAge": 0.0324,
+                "AveRooms": 0.1271,
+                "AveBedrms": 0.0472,
+                "Population": -0.1236,
+                "AveOccup": -0.151,
+                "Latitude": 1.0,
+                "Longitude": -0.8792,
+                "MedHouseVal": -0.1657
+            },
+            "Longitude": {
+                "MedInc": -0.0099,
+                "HouseAge": -0.1508,
+                "AveRooms": -0.0448,
+                "AveBedrms": 0.0109,
+                "Population": 0.1235,
+                "AveOccup": 0.1815,
+                "Latitude": -0.8792,
+                "Longitude": 1.0,
+                "MedHouseVal": -0.0697
+            },
+            "MedHouseVal": {
+                "MedInc": 0.6768,
+                "HouseAge": 0.0749,
+                "AveRooms": 0.2634,
+                "AveBedrms": -0.1252,
+                "Population": 0.0038,
+                "AveOccup": -0.2566,
+                "Latitude": -0.1657,
+                "Longitude": -0.0697,
+                "MedHouseVal": 1.0
+            }
+        }
+    },
+    "distribution_skewness": {
+        "MedInc": {
+            "skewness": 1.6467,
+            "direction": "right",
+            "interpretation": "highly skewed"
+        },
+        "HouseAge": {
+            "skewness": 0.0603,
+            "direction": "right",
+            "interpretation": "approximately symmetric"
+        },
+        "AveRooms": {
+            "skewness": 20.6979,
+            "direction": "right",
+            "interpretation": "highly skewed"
+        },
+        "AveBedrms": {
+            "skewness": 31.317,
+            "direction": "right",
+            "interpretation": "highly skewed"
+        },
+        "Population": {
+            "skewness": 4.9359,
+            "direction": "right",
+            "interpretation": "highly skewed"
+        },
+        "AveOccup": {
+            "skewness": 97.6396,
+            "direction": "right",
+            "interpretation": "highly skewed"
+        },
+        "Latitude": {
+            "skewness": 0.466,
+            "direction": "right",
+            "interpretation": "approximately symmetric"
+        },
+        "Longitude": {
+            "skewness": -0.2978,
+            "direction": "left",
+            "interpretation": "approximately symmetric"
+        },
+        "MedHouseVal": {
+            "skewness": 0.9778,
+            "direction": "right",
+            "interpretation": "moderately skewed"
+        }
+    },
+    "regression_analysis": {
+        "target_column": "MedHouseVal",
+        "feature_target_correlations": [
+            {
+                "feature": "MedInc",
+                "pearson_correlation": 0.6881,
+                "spearman_correlation": 0.6768,
+                "valid_observations": 20640
+            },
+            {
+                "feature": "AveRooms",
+                "pearson_correlation": 0.1519,
+                "spearman_correlation": 0.2634,
+                "valid_observations": 20640
+            },
+            {
+                "feature": "Latitude",
+                "pearson_correlation": -0.1442,
+                "spearman_correlation": -0.1657,
+                "valid_observations": 20640
+            },
+            {
+                "feature": "HouseAge",
+                "pearson_correlation": 0.1056,
+                "spearman_correlation": 0.0749,
+                "valid_observations": 20640
+            },
+            {
+                "feature": "AveBedrms",
+                "pearson_correlation": -0.0467,
+                "spearman_correlation": -0.1252,
+                "valid_observations": 20640
+            },
+            {
+                "feature": "Longitude",
+                "pearson_correlation": -0.046,
+                "spearman_correlation": -0.0697,
+                "valid_observations": 20640
+            },
+            {
+                "feature": "Population",
+                "pearson_correlation": -0.0246,
+                "spearman_correlation": 0.0038,
+                "valid_observations": 20640
+            },
+            {
+                "feature": "AveOccup",
+                "pearson_correlation": -0.0237,
+                "spearman_correlation": -0.2566,
+                "valid_observations": 20640
+            }
+        ]
+    }
+}
