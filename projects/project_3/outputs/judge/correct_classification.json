@@ -1,0 +1,40 @@
+{
+    "scenario": "correct_classification",
+    "question": "Which model was selected for customer churn and how did it perform?",
+    "expected_verdict": "passed",
+    "actual_verdict": "unavailable",
+    "verdict_matched": false,
+    "result": {
+        "success": false,
+        "model": "claude-haiku-4-5-20251001",
+        "verdict": "unavailable",
+        "scores": null,
+        "total_score": null,
+        "maximum_score": 10,
+        "issues": [],
+        "summary": "Judge execution failed: ValueError",
+        "original_response": "Logistic Regression was selected because it achieved the highest threshold-optimized out-of-fold F1 score of 0.6374. Threshold optimization increased pooled out-of-fold F1 from 0.6289 to 0.6374 at a threshold of 0.54. On the held-out test set, the model achieved accuracy of 0.7544, precision of 0.5260, recall of 0.7567, F1 of 0.6206, and ROC-AUC of 0.8408. The threshold was optimized using training data out-of-fold predictions, not the held-out test set.",
+        "corrected_response": null,
+        "final_response": null,
+        "evidence_validation": {
+            "status": "passed",
+            "valid": true,
+            "has_evidence": true,
+            "tools_checked": [
+                "evaluate_model"
+            ],
+            "successful_tools": 1,
+            "error_count": 0,
+            "warning_count": 0,
+            "issues": []
+        },
+        "usage": {
+            "input_tokens": 3800,
+            "output_tokens": 213,
+            "total_tokens": 4013,
+            "api_calls": 1
+        },
+        "error": "Judge execution failed: ValueError",
+        "execution_time_seconds": 3.1617
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "scenario": "correct_classification_retry",
+    "question": "Which model was selected for customer churn and how did it perform?",
+    "expected_verdict": "passed",
+    "actual_verdict": "passed",
+    "verdict_matched": true,
+    "result": {
+        "success": true,
+        "model": "claude-haiku-4-5-20251001",
+        "verdict": "passed",
+        "scores": {
+            "numerical_accuracy": 2,
+            "statistical_interpretation": 2,
+            "methodological_correctness": 2,
+            "evidence_grounding": 2,
+            "relevance_and_completeness": 2
+        },
+        "total_score": 10,
+        "maximum_score": 10,
+        "issues": [],
+        "summary": "The agent response is correct and well-supported by the computational evidence. Logistic Regression was appropriately selected based on the highest threshold-optimized out-of-fold F1 score (0.6374), all numerical metrics match the evidence precisely, and the methodology correctly describes threshold optimization on training out-of-fold predictions rather than the held-out test set.",
+        "original_response": "Logistic Regression was selected because it achieved the highest threshold-optimized out-of-fold F1 score of 0.6374. Threshold optimization increased pooled out-of-fold F1 from 0.6289 to 0.6374 at a threshold of 0.54. On the held-out test set, the model achieved accuracy of 0.7544, precision of 0.5260, recall of 0.7567, F1 of 0.6206, and ROC-AUC of 0.8408. The threshold was optimized using training data out-of-fold predictions, not the held-out test set.",
+        "corrected_response": "Logistic Regression was selected because it achieved the highest threshold-optimized out-of-fold F1 score of 0.6374. Threshold optimization increased pooled out-of-fold F1 from 0.6289 to 0.6374 at a threshold of 0.54. On the held-out test set, the model achieved accuracy of 0.7544, precision of 0.5260, recall of 0.7567, F1 of 0.6206, and ROC-AUC of 0.8408. The threshold was optimized using training data out-of-fold predictions, not the held-out test set.",
+        "final_response": "Logistic Regression was selected because it achieved the highest threshold-optimized out-of-fold F1 score of 0.6374. Threshold optimization increased pooled out-of-fold F1 from 0.6289 to 0.6374 at a threshold of 0.54. On the held-out test set, the model achieved accuracy of 0.7544, precision of 0.5260, recall of 0.7567, F1 of 0.6206, and ROC-AUC of 0.8408. The threshold was optimized using training data out-of-fold predictions, not the held-out test set.",
+        "evidence_validation": {
+            "status": "passed",
+            "valid": true,
+            "has_evidence": true,
+            "tools_checked": [
+                "evaluate_model"
+            ],
+            "successful_tools": 1,
+            "error_count": 0,
+            "warning_count": 0,
+            "issues": []
+        },
+        "usage": {
+            "input_tokens": 3800,
+            "output_tokens": 326,
+            "total_tokens": 4126,
+            "api_calls": 1
+        },
+        "error": null,
+        "execution_time_seconds": 3.8052
+    }
+}

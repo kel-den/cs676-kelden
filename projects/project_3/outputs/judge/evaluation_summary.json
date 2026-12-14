@@ -1,0 +1,35 @@
+[
+    {
+        "scenario": "incorrect_regression",
+        "success": true,
+        "expected_verdict": "failed",
+        "actual_verdict": "failed",
+        "verdict_matched": true,
+        "score": 5,
+        "issues_detected": 3,
+        "total_tokens": 3358,
+        "execution_time_seconds": 9.8672
+    },
+    {
+        "scenario": "correct_classification",
+        "success": false,
+        "expected_verdict": "passed",
+        "actual_verdict": "unavailable",
+        "verdict_matched": false,
+        "score": null,
+        "issues_detected": 0,
+        "total_tokens": 4013,
+        "execution_time_seconds": 3.1617
+    },
+    {
+        "scenario": "clarification_without_evidence",
+        "success": true,
+        "expected_verdict": "passed",
+        "actual_verdict": "passed",
+        "verdict_matched": true,
+        "score": 10,
+        "issues_detected": 0,
+        "total_tokens": 1599,
+        "execution_time_seconds": 2.1436
+    }
+]
