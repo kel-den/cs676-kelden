@@ -14,7 +14,9 @@
 ![Tests](https://img.shields.io/badge/Tests-140%20passed-2EA44F)
 ![Compute](https://img.shields.io/badge/Compute-CPU%20only-64748B)
 
-[Features](#-what-can-datapilot-do) · [Architecture](#-under-the-hood) · [Quick start](#-quick-start) · [Results](#-experimental-results) · [Reflection](#-what-i-learned)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://datapilot-ai-kelden.streamlit.app/)
+
+[Live application](#live-application) · [Features](#-what-can-datapilot-do) · [Architecture](#-under-the-hood) · [Quick start](#-quick-start) · [Results](#-experimental-results) · [Reflection](#-what-i-learned)
 
 </div>
 
@@ -24,11 +26,19 @@
 
 Machine learning can be intimidating. Which algorithm should you use? Which metric matters? Can you trust an AI-generated explanation?
 
-DataPilot AI brings **conversational AI, reproducible machine learning and statistical review** together in a locally hosted web application.
+DataPilot AI brings **conversational AI, reproducible machine learning and statistical review** together in a web application available both locally and on Streamlit Community Cloud.
 
 > **Research question:** How reliably can an agentic AI system select, execute, evaluate, and explain appropriate machine learning workflows across two structured datasets?
 
 The idea is simple: let Claude coordinate the analysis, let Python calculate the numbers, and let a review layer check the explanation.
+
+## Live Application
+
+**[Launch DataPilot AI](https://datapilot-ai-kelden.streamlit.app/)**
+
+Open the link in a web browser, select a dataset, and ask a question or explore the analytical results. Visitors do not need to install Python, run terminal commands, supply an API key, or sign in.
+
+The public deployment uses Streamlit Community Cloud and automatically initializes the two benchmark datasets. The original local application remains available for reproducible development and API testing.
 
 ## 🏆 Results at a glance
 
@@ -96,6 +106,15 @@ flowchart TD
 | Python tools | Actual statistical and ML computations |
 | Evidence validator + AI Judge | Deterministic checks and a separate Claude review |
 
+The diagram shows the logical architecture. Two execution modes share the same analytical modules and FastAPI endpoint logic:
+
+| Mode | Entry point | Backend communication |
+| --- | --- | --- |
+| Local | `app.py` | HTTP/JSON to a separately running FastAPI server |
+| Streamlit Cloud | `app_cloud.py` | In-process requests to the integrated FastAPI application |
+
+The cloud deployment uses Python 3.12, automatic dataset initialization, and Streamlit Secrets for Anthropic credentials. It does not require a separately hosted FastAPI service.
+
 Saved reports and live training are distinguished. A judge verdict is advisory, not proof of correctness.
 
 ## 🔬 How the analysis works
@@ -122,6 +141,8 @@ Saved reports and live training are distinguished. A judge verdict is advisory, 
 | Configuration and testing | python-dotenv, unittest, Git |
 
 ## ⚡ Quick start
+
+For browser-only access, use the [live application](https://datapilot-ai-kelden.streamlit.app/). The following instructions are for local installation and reproduction.
 
 Prerequisites: Git, [uv](https://docs.astral.sh/uv/), internet access for dataset acquisition, and an Anthropic API key for conversational features. No GPU is required.
 
@@ -342,7 +363,8 @@ The full automated suite passed in 6.696 seconds before a minor Streamlit width-
 
 ```text
 project_3/
-├── app.py                 # Streamlit frontend
+├── app.py                 # Local Streamlit frontend
+├── app_cloud.py           # Standalone cloud entry point with integrated backend
 ├── src/                   # Profiling, EDA, ML, agent, judge and API
 ├── scripts/               # Dataset acquisition
 ├── tests/                 # Automated tests
@@ -371,6 +393,7 @@ The project retains experimental reports rather than serialized fitted models. M
 - Feature importances and coefficients do not establish causality or statistical significance.
 - The AI Agent and Judge use the same underlying language model in separate calls. Shared reasoning errors, hallucinations, and intermittent review failures remain possible.
 - Conversation history and repeated evidence can increase latency and token consumption. One frontend follow-up consumed 26,819 tokens.
+- The public cloud deployment depends on hosting resources and external API availability.
 - The evaluation uses a limited set of live and controlled experiments, not a comprehensive repeated reliability benchmark. The application requires internet access for Claude and does not persist conversations across backend restarts.
 
 ## 💡 What I learned
